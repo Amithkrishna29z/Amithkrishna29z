@@ -101,19 +101,19 @@ Somewhere in these 98 repos is a `volkswagen` repo. I'm not explaining it.
 
 <table><tr><td width="55%" valign="top">
 
-**🎲 Repo roulette — 2026-12-01**
+**🎲 Repo roulette — 2026-12-03**
 
-### [mini-rate-limiter](https://github.com/Amithkrishna29z/mini-rate-limiter)
+### [java-byteCode-engineering](https://github.com/Amithkrishna29z/java-byteCode-engineering)
 
-Token bucket, thread-safe, small enough to read in one sitting.
+Rewriting classes after javac has already had its say.
 
-`Java · JUnit 5`
+`Java · ASM`
 
 </td><td width="45%" valign="top">
 
 **💡 Something I believe today**
 
-> If the retry has no jitter, you did not build a retry — you built a thundering herd.
+> An abstraction with exactly one implementation is a rename with extra steps.
 
 <sub>Rotated by <a href="https://github.com/Amithkrishna29z/Amithkrishna29z/blob/main/.github/workflows/daily.yml">a cron job</a>, not by hand. Come back tomorrow.</sub>
 
